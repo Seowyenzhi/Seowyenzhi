@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hi, I'm Seow Yen Zhi
 
-<!--
-**Seowyenzhi/Seowyenzhi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science (Bioinformatics) student at Universiti Teknologi Malaysia (UTM)  
+🌍 Exchange student at University of Hradec Kralove, Czech Republic (2025/2026)  
+🌱 Currently learning software development, web systems and data analysis  
+💼 Seeking internship opportunities to gain real-world experience  
 
-Here are some ideas to get you started:
+## 🧑‍💻 About Me
+- Based in Malaysia  
+- Interested in programming, databases and system development  
+- Enjoy building simple systems to solve real problems  
+- Open to learning new technologies and improving my skills  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- Programming: Python, Java, C++  
+- Web: HTML, CSS, JavaScript, PHP  
+- Database: MySQL  
+- Basic data handling using Excel  
+
+## 📫 Contact
+- Email: seowyenzhi@graduate.utm.my
+- Location: Malaysia  
+- GitHub: https://github.com/Seowyenzhi
+
+⭐ Thanks for visiting my profile!
